@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista TODO - LAB B</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>📝 Moja Lista TODO</h1>
+
+<!-- pole wyszukiwarki -->
+<div class="search-container">
+    <input type="text" id="searchInput" placeholder="🔍 Wyszukaj zadanie (min. 2 znaki)...">
+</div>
+
+<!-- lista zadań -->
+<ul id="taskList">
+    <!-- tutaj będą zadania -->
+</ul>
+
+<!-- formularz dodawania zadań -->
+<div class="add-container">
+    <h2>➕ Dodaj nowe zadanie</h2>
+
+    <div class="input-group">
+        <label for="taskInput">Treść zadania:</label>
+        <input type="text" id="taskInput" placeholder="Wpisz zadanie (3-255 znaków)">
+        <div id="taskError" class="error"></div>
+    </div>
+
+    <div class="input-group">
+        <label for="dateInput">Termin:</label>
+        <input type="date" id="dateInput">
+        <div id="dateError" class="error"></div>
+    </div>
+
+    <button id="addBtn">Dodaj zadanie</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
