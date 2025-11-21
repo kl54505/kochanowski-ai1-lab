@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Puzzle - Lab C</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin=""/>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+
+    <!-- Leaflet-image plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-image@0.4.0/leaflet-image.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <!-- lewy panel z mapą -->
+    <div class="left-panel">
+        <div id="map"></div>
+        <div class="controls">
+            <button id="getLocationBtn" class="btn">
+                Get Location
+            </button>
+            <button id="saveMapBtn" class="btn">
+                Generate Puzzle
+            </button>
+            <div id="coordinates" class="coordinates"></div>
+        </div>
+    </div>
+
+    <!-- prawy panel z puzzlami -->
+    <div class="right-panel">
+        <!-- Puzzle Board -->
+        <div id="puzzleBoard" class="puzzle-board">
+            <div class="puzzle-grid" id="puzzleGrid">
+                <!-- tutaj będzie miejsce do układania puzzli -->
+            </div>
+        </div>
+
+        <!-- kontener z puzzlami -->
+        <div id="puzzlePieces" class="puzzle-pieces">
+            <!-- puzzle pojawią się tutaj -->
+        </div>
+    </div>
+</div>
+
+<canvas id="mapCanvas" style="display: none;"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
