@@ -38,6 +38,35 @@ switch ($action) {
         $controller = new \App\Controller\PostController();
         $view = $controller->deleteAction($_REQUEST['id'], $router);
         break;
+    case 'supercar-index':
+        $controller = new \App\Controller\SupercarController();
+        $view = $controller->indexAction($templating, $router);
+        break;
+    case 'supercar-create':
+        $controller = new \App\Controller\SupercarController();
+        $view = $controller->createAction($_REQUEST['supercar'] ?? null, $templating, $router);
+        break;
+    case 'supercar-edit':
+        if (! $_REQUEST['id']) {
+            break;
+        }
+        $controller = new \App\Controller\SupercarController();
+        $view = $controller->editAction($_REQUEST['id'], $_REQUEST['supercar'] ?? null, $templating, $router);
+        break;
+    case 'supercar-show':
+        if (! $_REQUEST['id']) {
+            break;
+        }
+        $controller = new \App\Controller\SupercarController();
+        $view = $controller->showAction($_REQUEST['id'], $templating, $router);
+        break;
+    case 'supercar-delete':
+        if (! $_REQUEST['id']) {
+            break;
+        }
+        $controller = new \App\Controller\SupercarController();
+        $view = $controller->deleteAction($_REQUEST['id'], $router);
+        break;
     case 'info':
         $controller = new \App\Controller\InfoController();
         $view = $controller->infoAction();
